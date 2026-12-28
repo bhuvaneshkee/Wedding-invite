@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Bhuvanesh weds Keerthiga</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--m:#6d0f1f;--d:#33060e;--g:#c99a3b;--i:#fbf3e2;--l:#2f6b3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--d);font:19px/1.5 'Cormorant Garamond',serif;color:#3b1a12;text-align:center}
+main{max-width:480px;margin:auto;background:var(--i);overflow:clip}
+section{padding:72px 24px;position:relative}
+h1,h2{color:var(--m);font-weight:400;line-height:1.1}h2{font-size:42px;margin-bottom:20px}
+h1{font-size:56px}.s{font-family:'Great Vibes',cursive;color:var(--g);font-size:40px;display:block}
+.btn{display:inline-block;background:var(--m);color:var(--i);border:1px solid var(--g);border-radius:40px;padding:10px 26px;margin:8px 4px;font:600 18px 'Cormorant Garamond',serif;text-decoration:none;cursor:pointer}
+.card{background:#fffaf0;border:1px solid var(--g);border-radius:120px 120px 14px 14px;padding:42px 20px 24px;margin:20px 0}
+.toran{position:absolute;top:0;left:0;right:0;height:44px;background:radial-gradient(circle at 50% 0,#f2a413 9px,transparent 10px) 0 0/22px 22px repeat-x,radial-gradient(ellipse 6px 18px at 50% 45%,var(--l) 95%,transparent) 0 8px/22px 36px repeat-x}
+#doors{position:fixed;inset:0;z-index:20;display:flex;justify-content:center;perspective:1200px;transition:visibility 0s 1.8s}
+.leaf{width:min(50%,240px);height:100%;background:radial-gradient(circle,#e8bd5c 4px,transparent 5px) 0 0/48px 64px,linear-gradient(90deg,#4a0914,#7c1426,#4a0914);border:8px solid var(--g);transition:transform 1.8s ease-in-out;transform-origin:left}
+.leaf+.leaf{transform-origin:right}
+#open{position:absolute;top:44%;background:var(--i);color:var(--m);padding:18px 34px;font-size:22px}
+.gone{visibility:hidden}.gone .leaf{transform:rotateY(-105deg)}.gone .leaf+.leaf{transform:rotateY(105deg)}.gone #open{display:none}
+#hero{background:linear-gradient(var(--i) 55%,#f0c775);min-height:100svh}
+#count{display:flex;gap:10px;justify-content:center;margin:24px 0}
+#count div{background:#fff;border-radius:10px;width:68px;padding:8px 0;box-shadow:0 3px 10px #6d0f1f22;font-size:14px}#count b{display:block;font-size:28px;color:var(--m)}
+svg{display:block;width:100%;height:auto}
+#story{height:380vh;padding:0;background:var(--m);color:var(--i)}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#stage h2{color:var(--i);position:absolute;top:7%;left:0;right:0}
+.ph{position:absolute;top:24%;width:46%;background:#fff;padding:8px 8px 6px;color:var(--m);box-shadow:0 12px 30px #0007;will-change:transform}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+#p1{left:3%}#p2{right:3%}.ph figcaption{font-size:32px}#p2 img{object-position:50% 30%}
+#end{position:absolute;bottom:9%;left:16px;right:16px;font-size:24px}
+.fam h3{font-size:32px;color:var(--m);font-weight:600}
+#rec{background:var(--d);color:var(--i)}#rec h2{color:var(--g)}#rec .card{background:var(--m)}
+.row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}
+.place{flex:0 0 82%;scroll-snap-align:center;background:#fff;border-radius:14px;overflow:hidden;padding-bottom:16px}.place svg{background:linear-gradient(#f6b85c,#fbe6bd);margin-bottom:12px}.place a{color:var(--m)}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:80% 0;background:#f2a413;pointer-events:none;z-index:10;animation:f 9s linear infinite}
+@keyframes f{to{transform:translate(50px,110vh) rotate(500deg)}}
+#snd{position:fixed;right:14px;bottom:14px;z-index:30;padding:8px 16px;margin:0}
+@media(prefers-reduced-motion:reduce){.petal{display:none}.leaf{transition:none}}
+#bg{position:fixed;inset:-20px 0;z-index:-1;overflow:hidden}
+#bg::before,#bg::after{content:"";position:absolute;inset:0}
+#bg::before{background:url("https://commons.wikimedia.org/wiki/Special:FilePath/Madurai_Meenakshi_Amman_Temple_Gopuram_view.jpg?width=1280") center/cover,linear-gradient(#e89a4a,#5a1020);animation:zoom 24s ease-in-out infinite alternate}
+#bg::after{background:radial-gradient(circle,#ffd27a99 0 3px,transparent 9px) 0 0/130px 170px,radial-gradient(circle,#fff3c466 0 2px,transparent 7px) 60px 90px/170px 210px,linear-gradient(#0000,#33060e88);animation:glow 14s linear infinite}
+@keyframes zoom{to{transform:scale(1.18) translateY(-2%)}}
+@keyframes glow{to{background-position:0 -340px,60px -330px,0 0}}
+main{background:none}section{background:#fbf3e2e8}
+#hero{background:none;display:flex;flex-direction:column;justify-content:flex-end}
+.panel{background:#fbf3e2d9;border-radius:160px 160px 18px 18px;padding:54px 8px 4px}
+#story{background:#6d0f1fd9}#rec{background:#33060eeb}
+.place img{display:block;width:100%;aspect-ratio:300/165;object-fit:cover;margin-bottom:12px}
+.cr{font-size:14px;margin-top:20px}.cr a{color:inherit}
+@media(prefers-reduced-motion:reduce){#bg::before,#bg::after{animation:none}}
+#hero{justify-content:center;padding:52px 12px 24px}
+.art{display:block;width:100%;border:3px solid var(--g);border-radius:18px;box-shadow:0 12px 30px #0006;margin-bottom:12px}
+.panel{border-radius:60px 60px 18px 18px;padding-top:24px}
+</style></head><body>
+<div id="doors"><div class="leaf"></div><div class="leaf"></div><button class="btn" id="open">You are invited<br>Tap to open</button></div>
+<button class="btn" id="snd" aria-label="Play or pause music">♪ Play</button>
+<div id="bg" aria-hidden="true"></div>
+<main>
+<section id="hero"><div class="toran"></div>
+<img class="art" src="assets/wedding.jpg" alt="Illustration of a wedding ceremony with family cheering">
+<div class="panel"><h1>Bhuvanesh<span class="s">weds</span>Keerthiga</h1>
+<p style="margin-top:16px">Monday, 8 February 2027, Madurai</p>
+<div id="count" aria-label="Time left until the wedding"></div>
+</div>
+</section>
+<section id="story"><div id="stage"><h2>Two little stories<span class="s">one beautiful chapter</span></h2>
+<figure class="ph" id="p1"><img src="assets/groom.jpg" alt="Bhuvanesh as a child"><figcaption class="s">Bhuvanesh</figcaption></figure>
+<figure class="ph" id="p2"><img src="assets/bride.jpg" alt="Keerthiga as a baby"><figcaption class="s">Keerthiga</figcaption></figure>
+<p id="end"><span class="s">and now, together</span>Once little, now ready to begin a life as one.</p></div></section>
+<section class="fam"><h2>Our families</h2><p>With joyful hearts, we invite you with your family and friends.</p>
+<div class="card"><h3>J. Bhuvanesh, B.E.</h3><p>World Bank, Chennai<br>Son of<br><b>Sri S. Jayaprakash, B.Com.</b><br>(Proprietor, JP Builders)<br>and <b>Smt. S. Janaki, B.Sc., B.Ed.</b></p></div>
+<div class="card"><h3>U. Keerthiga, B.Tech., MBA</h3><p>Optum, Chennai<br>Daughter of<br><b>Sri T. Udhayaselvan (Late)</b><br>and <b>Smt. U. Lakshmi</b></p></div></section>
+<section id="wed"><div class="toran"></div><h2>The wedding</h2>
+<div class="card"><p><b>Monday, 8 February 2027</b><br>9.00 a.m. to 10.30 a.m.</p><a class="btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bhuvanesh+%26+Keerthiga+Wedding&dates=20270208T033000Z/20270208T050000Z&location=Sri+Radhalakshmi+Palace,+Madurai">Add to calendar</a></div></section>
+<section id="rec"><h2>The reception</h2>
+<div class="card"><p><b>Sunday, 7 February 2027</b><br>7.00 p.m. onwards</p><a class="btn" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bhuvanesh+%26+Keerthiga+Reception&dates=20270207T133000Z/20270207T163000Z&location=Sri+Radhalakshmi+Palace,+Madurai">Add to calendar</a></div></section>
+<section><h2>Venue</h2><p><b>Sri Radhalakshmi Palace</b><br>Parasurampatti Salai, Moondrumavadi,<br>Ko. Pudhur, Madurai</p>
+<a class="btn" target="_blank" href="https://maps.app.goo.gl/tSeXgUG6bPRBjBH17?g_st=ac">Get directions</a>
+<p style="margin-top:24px">Coming from out of town? Madurai is served by Madurai Junction railway station, Mattuthavani bus stand and Madurai airport.</p></section>
+<section><h2>Places to explore</h2><div class="row" id="places"></div><p>Swipe to see more</p></section>
+<section><h2>Thank you</h2><p>Your presence and blessings will make our celebration complete.</p><span class="s">Bhuvanesh &amp; Keerthiga</span><p>With best compliments from friends and relatives</p>
+<p class="cr">Temple photos from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_Amman_Temple_Gopuram_view.jpg">Sundaram Perumal 96</a>, <a href="https://commons.wikimedia.org/wiki/File:Madurai_Meenakshi_temple_2.jpg">Kumar Appaiah</a>, <a href="https://commons.wikimedia.org/wiki/File:Kallazhagar_(23).jpg">Ssriram mt</a>, <a href="https://commons.wikimedia.org/wiki/File:Thirumalai_nayakar_mahal_(11875879403).jpg">Ashwin Kumar (CC BY-SA 2.0)</a>. Licence details at each link.</p></section>
+</main>
+<audio id="a" src="assets/music.mp3" loop preload="auto"></audio>
+<script>
+const $=q=>document.querySelector(q),a=$('#a'),snd=$('#snd');
+const play=()=>a.play().catch(()=>{});
+a.onplay=()=>snd.textContent='❚❚ Pause';a.onpause=()=>snd.textContent='♪ Play';
+snd.onclick=()=>a.paused?play():a.pause();
+document.body.style.overflow='hidden';
+$('#open').onclick=()=>{play();$('#doors').classList.add('gone');document.body.style.overflow=''};
+function tick(){let s=Math.max(0,(new Date('2027-02-08T09:00:00+05:30')-Date.now())/1000);
+$('#count').innerHTML=[['days',s/86400],['hours',s/3600%24],['mins',s/60%60],['secs',s%60]].map(([n,v])=>`<div><b>${Math.floor(v)}</b>${n}</div>`).join('')}
+tick();setInterval(tick,1000);
+const R=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${c}"/>`;
+let gop='';for(let i=0;i<7;i++)gop+=R(70+i*10,145-i*18,160-i*20,16,i%2?'#a8432a':'#6d0f1f');
+let mahal=R(20,40,260,18,'#6d0f1f');for(let x=30;x<260;x+=50)mahal+=`<path d="M${x} 165V100q20-45 40 0v65h-6v-62q-14-30-28 0v62z" fill="#a8432a"/>`;
+const hill='<path d="M0 165L80 60l60 70 60-90 100 125z" fill="#2f6b3a"/>';
+const pic={'Thirumalai Nayakkar Mahal':'Thirumalai_nayakar_mahal_(11875879403).jpg','Meenakshi Amman Temple':'Madurai_Meenakshi_temple_2.jpg','Alagar Kovil':'Kallazhagar_(23).jpg'};
+$('#places').innerHTML=[['Meenakshi Amman Temple','Towering gopurams in the heart of the city.',gop],['Thirumalai Nayakkar Mahal','A 17th century palace known for its grand pillars.',mahal],['Alagar Kovil','A temple at the foot of green hills outside Madurai.',hill]].map(([n,t,s])=>`<div class="place">${pic[n]?`<img src="https://commons.wikimedia.org/wiki/Special:FilePath/${pic[n]}?width=800" alt="${n}">`:`<svg viewBox="0 0 300 165">${s}</svg>`}<h3>${n}</h3><p>${t}</p><a target="_blank" href="https://www.google.com/maps/search/${encodeURIComponent(n+' Madurai')}">Open in Maps</a></div>`).join('');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function scroll(){const r=$('#story').getBoundingClientRect();
+const p=still?1:Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+const e=(f,t)=>{const x=Math.min(1,Math.max(0,(p-f)/(t-f)));return 1-(1-x)**3};
+const one=e(0,.3),two=e(.2,.5),join=e(.55,.8);
+$('#p1').style.transform=`translate(${(one-1)*130}%,${join*8}%) rotate(${-20+13*one+3*join}deg) scale(${1-.08*join})`;
+$('#p2').style.transform=`translate(${(1-two)*130}%,${(1-join)*22+join*8}%) rotate(${20-13*two-3*join}deg) scale(${1-.08*join})`;
+$('#end').style.opacity=join}
+addEventListener('scroll',scroll,{passive:true});addEventListener('resize',scroll);scroll();
+for(let i=0;i<14;i++){const d=document.createElement('i');d.className='petal';d.style.left=Math.random()*100+'%';d.style.animationDelay=-Math.random()*9+'s';document.body.append(d)}
+</script></body></html>
